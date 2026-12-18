@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# run-time files
+state.json
+state.json.tmp
+commands.jsonl
+agent.log
+probe/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
